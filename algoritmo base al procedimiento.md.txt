@@ -1,0 +1,56 @@
+algoritmo base al procedimiento 
+
+1. Solicitar el nombre del asegurado.
+2. Solicitar la edad del asegurado.
+3. Convertir la edad a número.
+4. Verificar si el asegurado es mayor de edad.
+Si la edad es menor de 18:
+
+Mostrar mensaje indicando que no puede asegurarse.
+
+Finalizar el proceso.
+
+Si es mayor o igual a 18:
+
+Continuar con la cotización.
+
+5. Preguntar si el asegurado está casado.
+6. Si está casado:
+Solicitar la edad del cónyuge.
+
+Convertir la edad del cónyuge a número.
+
+Determinar el recargo según su rango de edad:
+
+18–24 → 10%
+
+25–49 → 20%
+
+50 o más → 30%
+
+Sumar ese recargo al total.
+
+7. Preguntar si tiene hijos.
+8. Si tiene hijos:
+Solicitar cuántos hijos tiene.
+
+Convertir la cantidad a número.
+
+Calcular recargo por hijos:
+
+Cada hijo suma un 20% del precio base.
+
+Sumar ese recargo al total.
+
+9. Calcular el recargo del asegurado según su edad:
+18–24 → 10%
+
+25–49 → 20%
+
+50 o más → 30%
+
+Sumar ese recargo al total.
+
+10. Sumar todos los recargos al precio base.
+11. Mostrar el recargo total.
+12. Mostrar el precio final de la cotización.

@@ -1,0 +1,12 @@
+analysis de requerimiento
+La empresa TK‑U tiene un problema de organización porque todas las cotizaciones se hacen de forma manual. Esto provoca atrasos, poca eficiencia y que no puedan atender a todos los posibles clientes. Para mejorar su proceso, necesitan automatizar la cotización del seguro, de modo que sea más rápida, ordenada y accesible para cualquier persona que quiera asegurarse.
+
+El precio base del seguro puede aumentar dependiendo de la información que proporcione el cliente. Los casos que generan cambios en la cotización son:
+
+La edad del asegurado: según su rango de edad se aplica un recargo del 10%, 20% o 30%.
+
+Si está casado: si tiene cónyuge, también se toma en cuenta la edad del esposo/a y se aplica el mismo tipo de recargo por rangos.
+
+La cantidad de hijos: cada hijo genera un recargo adicional del 20% sobre el precio base.
+
+Estos datos son fáciles de proporcionar por el cliente y permiten calcular una cotización personalizada de manera rápida y automática.
